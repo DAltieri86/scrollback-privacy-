@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ScrollBack Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f8fb;
+        --text: #1f2430;
+        --muted: #5f687a;
+        --surface: #ffffff;
+        --border: #e4e7ef;
+        --accent: #4267d9;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1117;
+          --text: #e8eaf6;
+          --muted: #a3abc2;
+          --surface: #1a1d27;
+          --border: rgba(255,255,255,0.1);
+          --accent: #8aa3ff;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+        margin: 0;
+      }
+      main {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        margin: 40px auto;
+        max-width: 860px;
+        padding: 34px;
+      }
+      h1 { line-height: 1.15; margin-top: 0; }
+      h2 { margin-top: 28px; }
+      p, li { color: var(--muted); }
+      a { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ScrollBack Privacy Policy</h1>
+      <p>Last updated: May 19, 2026</p>
+
+      <h2>Overview</h2>
+      <p>ScrollBack is a local-first Chrome extension for saving and restoring checkpoints inside web pages. The extension does not use analytics, advertising, tracking pixels, or a remote backend.</p>
+
+      <h2>Data Stored Locally</h2>
+      <p>To provide its core functionality, ScrollBack stores checkpoint data in Chrome local storage on your device. This may include page URLs, page titles, domain names, scroll position, page progress, nearby visible text snippets, headings, user labels, user notes, checkpoint type, timestamps, pinned status, and local settings.</p>
+
+      <h2>Data Transmission</h2>
+      <p>ScrollBack does not transmit page content, checkpoint notes, browsing data, or saved URLs to a ScrollBack server. There is no ScrollBack server.</p>
+
+      <h2>Payments</h2>
+      <p>Pro payments are handled by ExtensionPay. ScrollBack may check payment status through ExtensionPay and store a local paid/not-paid status cache. Payment processing is handled by ExtensionPay and its payment providers. See ExtensionPay's privacy policy at <a href="https://extensionpay.com/privacy" rel="noopener">https://extensionpay.com/privacy</a>.</p>
+
+      <h2>Permissions</h2>
+      <p>ScrollBack uses browser permissions only to save and restore checkpoints, open tabs, run the content script on pages where checkpoints can be saved, show optional notifications, and manage local extension data.</p>
+
+      <h2>Export and Import</h2>
+      <p>If you export your data, the exported file is created locally by your browser. You control where that file is saved and shared.</p>
+
+      <h2>Contact</h2>
+      <p>Contact: use the support email listed on the ScrollBack Chrome Web Store item.</p>
+    </main>
+  </body>
+</html>
